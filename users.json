@@ -1,0 +1,10 @@
+{
+    "shruthi": {
+        "password": "apt123",
+        "role": "Executive"
+    },
+    "riya": {
+        "password": "123456",
+        "role": "Project Manager"
+    }
+}
